@@ -1,0 +1,12 @@
+{
+  "stable": {
+    "version": "1.2.3",
+    "zip": "update_stable.zip",
+    "notes": "v1.2.3 在线增量更新包"
+  },
+  "multiproduct": {
+    "version": "1.2.3",
+    "zip": "update_multiproduct.zip",
+    "notes": "v1.2.3 在线增量更新包"
+  }
+}
