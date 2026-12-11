@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "1.2.3",
+    "version": "1.2.4",
     "zip": "update_stable.zip",
-    "notes": "v1.2.3 在线增量更新包"
+    "notes": "1. 更新完成后首次重启自动弹出版本对比与更新日志\n2. 全面接入 GitHub 秒级增量更新（仅 ~200 KB）\n3. 统一控件高度、放大字体、优化预览自适应"
   },
   "multiproduct": {
-    "version": "1.2.3",
+    "version": "1.2.4",
     "zip": "update_multiproduct.zip",
-    "notes": "v1.2.3 在线增量更新包"
+    "notes": "1. 更新完成后首次重启自动弹出版本对比与更新日志\n2. 全面接入 GitHub 秒级增量更新（仅 ~200 KB）\n3. 统一控件高度、放大字体、优化预览自适应"
   }
 }
