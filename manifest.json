@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "1.9.4",
+    "version": "1.9.5",
     "zip": "update_stable.zip",
-    "notes": "v1.9.4 在线增量更新包"
+    "notes": "v1.9.5 在线增量更新包"
   },
   "multiproduct": {
-    "version": "1.9.4",
+    "version": "1.9.5",
     "zip": "update_multiproduct.zip",
-    "notes": "v1.9.4 在线增量更新包"
+    "notes": "v1.9.5 在线增量更新包"
   }
 }
