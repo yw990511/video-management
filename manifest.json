@@ -5,8 +5,8 @@
     "notes": "v1.9.6 在线增量更新包"
   },
   "multiproduct": {
-    "version": "2.2.1",
+    "version": "2.2.2",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.1 总素材库跨目录改名与浮层快捷键优化"
+    "notes": "v2.2.2 素材库默认按原文件夹自然文件名排序"
   }
 }
