@@ -5,8 +5,8 @@
     "notes": "v1.9.5 在线增量更新包"
   },
   "multiproduct": {
-    "version": "2.0.3",
+    "version": "2.0.9",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.0.3 在线增量更新包"
+    "notes": "v2.0.9 在线增量更新包"
   }
 }
