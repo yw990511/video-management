@@ -5,8 +5,8 @@
     "notes": "v1.9.6 在线增量更新包"
   },
   "multiproduct": {
-    "version": "2.2.2",
+    "version": "2.2.3",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.2 素材库默认按原文件夹自然文件名排序"
+    "notes": "v2.2.3 总素材库目录名自动带上级文件夹名区分"
   }
 }
