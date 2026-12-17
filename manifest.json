@@ -5,8 +5,8 @@
     "notes": "v1.9.6 在线增量更新包"
   },
   "multiproduct": {
-    "version": "2.0.9",
+    "version": "2.2.0",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.0.9 在线增量更新包"
+    "notes": "v2.2.0 新增总素材库（按产品聚合多批次目录）"
   }
 }
