@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.2",
+    "version": "2.0.3",
     "zip": "update_stable.zip",
-    "notes": "v2.0.2 目录浮层全选/清空、撤销合并二次确认与回车快捷合并"
+    "notes": "v2.0.3 扩大总素材库聚合目录浮层尺寸"
   },
   "multiproduct": {
-    "version": "2.2.5",
+    "version": "2.2.6",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.5 目录浮层全选/清空、撤销合并二次确认与回车快捷合并"
+    "notes": "v2.2.6 扩大总素材库聚合目录浮层尺寸"
   }
 }
