@@ -5,8 +5,8 @@
     "notes": "v2.0.1 总素材库支持多目录自主合并与一键撤销合并"
   },
   "multiproduct": {
-    "version": "2.2.3",
+    "version": "2.2.4",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.3 总素材库目录名自动带上级文件夹名区分"
+    "notes": "v2.2.4 总素材库支持多目录自主合并、自选输出位置、产品名胶囊与一键撤销合并"
   }
 }
