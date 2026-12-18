@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.6",
+    "version": "2.0.7",
     "zip": "update_stable.zip",
-    "notes": "v2.0.6 小屏预览框长边最大化铺满优化"
+    "notes": "v2.0.7 修复旧素材库打开/拖入识别失败与更新循环提示Bug"
   },
   "multiproduct": {
-    "version": "2.2.9",
+    "version": "2.2.10",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.9 小屏预览框长边最大化铺满优化"
+    "notes": "v2.2.10 修复旧素材库打开/拖入识别失败与更新循环提示Bug"
   }
 }
