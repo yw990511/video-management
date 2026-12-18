@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.8",
+    "version": "2.0.9",
     "zip": "update_stable.zip",
-    "notes": "v2.0.8 修复低版本 macOS 素材预览不显示与浮层透明兼容问题"
+    "notes": "v2.0.9 修复更新重启时 Dock 出现双图标与旧进程残留问题"
   },
   "multiproduct": {
-    "version": "2.2.11",
+    "version": "2.2.12",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.11 修复低版本 macOS 素材预览不显示与浮层透明兼容问题"
+    "notes": "v2.2.12 修复更新重启时 Dock 出现双图标与旧进程残留问题"
   }
 }
