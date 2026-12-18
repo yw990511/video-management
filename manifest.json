@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.1",
+    "version": "2.0.2",
     "zip": "update_stable.zip",
-    "notes": "v2.0.1 总素材库支持多目录自主合并与一键撤销合并"
+    "notes": "v2.0.2 目录浮层全选/清空、撤销合并二次确认与回车快捷合并"
   },
   "multiproduct": {
-    "version": "2.2.4",
+    "version": "2.2.5",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.4 总素材库支持多目录自主合并、自选输出位置、产品名胶囊与一键撤销合并"
+    "notes": "v2.2.5 目录浮层全选/清空、撤销合并二次确认与回车快捷合并"
   }
 }
