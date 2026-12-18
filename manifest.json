@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.4",
+    "version": "2.0.5",
     "zip": "update_stable.zip",
-    "notes": "v2.0.4 总素材库支持按单次分类批次单独筛选显示"
+    "notes": "v2.0.5 小屏 MacBook 适配：侧边栏折叠(⌘\\)、筛选栏自适应与矮屏紧凑布局"
   },
   "multiproduct": {
-    "version": "2.2.7",
+    "version": "2.2.8",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.7 总素材库支持按单次分类批次单独筛选显示"
+    "notes": "v2.2.8 小屏 MacBook 适配：侧边栏折叠(⌘\\)、筛选栏自适应与矮屏紧凑布局"
   }
 }
