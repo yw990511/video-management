@@ -1,8 +1,8 @@
 {
   "stable": {
-    "version": "1.9.6",
+    "version": "2.0.0",
     "zip": "update_stable.zip",
-    "notes": "v1.9.6 在线增量更新包"
+    "notes": "v2.0.0 同步总素材库、原文件名自然排序、星标双备份与结束并清空"
   },
   "multiproduct": {
     "version": "2.2.3",
