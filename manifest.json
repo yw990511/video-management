@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.5",
+    "version": "2.0.6",
     "zip": "update_stable.zip",
-    "notes": "v2.0.5 小屏 MacBook 适配：侧边栏折叠(⌘\\)、筛选栏自适应与矮屏紧凑布局"
+    "notes": "v2.0.6 小屏预览框长边最大化铺满优化"
   },
   "multiproduct": {
-    "version": "2.2.8",
+    "version": "2.2.9",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.8 小屏 MacBook 适配：侧边栏折叠(⌘\\)、筛选栏自适应与矮屏紧凑布局"
+    "notes": "v2.2.9 小屏预览框长边最大化铺满优化"
   }
 }
