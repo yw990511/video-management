@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.9",
+    "version": "2.0.10",
     "zip": "update_stable.zip",
-    "notes": "v2.0.9 修复更新重启时 Dock 出现双图标与旧进程残留问题"
+    "notes": "v2.0.10 修复 macOS 27.2 更新解压失败与无法自动重启问题"
   },
   "multiproduct": {
-    "version": "2.2.12",
+    "version": "2.2.13",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.12 修复更新重启时 Dock 出现双图标与旧进程残留问题"
+    "notes": "v2.2.13 修复 macOS 27.2 更新解压失败与无法自动重启问题"
   }
 }
