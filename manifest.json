@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.7",
+    "version": "2.0.8",
     "zip": "update_stable.zip",
-    "notes": "v2.0.7 修复旧素材库打开/拖入识别失败与更新循环提示Bug"
+    "notes": "v2.0.8 修复低版本 macOS 素材预览不显示与浮层透明兼容问题"
   },
   "multiproduct": {
-    "version": "2.2.10",
+    "version": "2.2.11",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.10 修复旧素材库打开/拖入识别失败与更新循环提示Bug"
+    "notes": "v2.2.11 修复低版本 macOS 素材预览不显示与浮层透明兼容问题"
   }
 }
