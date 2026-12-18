@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.3",
+    "version": "2.0.4",
     "zip": "update_stable.zip",
-    "notes": "v2.0.3 扩大总素材库聚合目录浮层尺寸"
+    "notes": "v2.0.4 总素材库支持按单次分类批次单独筛选显示"
   },
   "multiproduct": {
-    "version": "2.2.6",
+    "version": "2.2.7",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.6 扩大总素材库聚合目录浮层尺寸"
+    "notes": "v2.2.7 总素材库支持按单次分类批次单独筛选显示"
   }
 }
