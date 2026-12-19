@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.10",
+    "version": "2.0.11",
     "zip": "update_stable.zip",
-    "notes": "v2.0.10 修复 macOS 27.2 更新解压失败与无法自动重启问题"
+    "notes": "v2.0.11 识别失败素材自动放入「错误-需要手动识别」并在素材库支持筛选与手动编辑"
   },
   "multiproduct": {
-    "version": "2.2.13",
+    "version": "2.2.14",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.13 修复 macOS 27.2 更新解压失败与无法自动重启问题"
+    "notes": "v2.2.14 识别失败素材自动放入「错误-需要手动识别」并在素材库支持筛选与手动编辑"
   }
 }
