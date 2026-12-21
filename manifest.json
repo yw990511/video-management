@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.13",
+    "version": "2.0.14",
     "zip": "update_stable.zip",
-    "notes": "v2.0.13 修复后台文件夹与前台素材库数量不一致（自动补全漏索引素材）"
+    "notes": "v2.0.14 彻底修复总素材库与合并/撤销导入时漏显未索引素材"
   },
   "multiproduct": {
-    "version": "2.2.16",
+    "version": "2.2.17",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.16 修复后台文件夹与前台素材库数量不一致（自动补全漏索引素材）"
+    "notes": "v2.2.17 彻底修复总素材库与合并/撤销导入时漏显未索引素材"
   }
 }
