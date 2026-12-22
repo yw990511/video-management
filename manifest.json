@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.15",
+    "version": "2.0.16",
     "zip": "update_stable.zip",
-    "notes": "v2.0.15 修复交接导入带外层目录时颜色误显示为产品名的问题"
+    "notes": "v2.0.16 新增全局持久化运行日志 app.log 与一键打开日志按钮"
   },
   "multiproduct": {
-    "version": "2.2.18",
+    "version": "2.2.19",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.18 修复交接导入带外层目录时颜色误显示为产品名的问题"
+    "notes": "v2.2.19 新增全局持久化运行日志 app.log 与一键打开日志按钮"
   }
 }
