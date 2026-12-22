@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.20",
+    "version": "2.0.21",
     "zip": "update_stable.zip",
-    "notes": "v2.0.20 修复多文件夹原生拖入、待筛选队列排版与工作台布局优化"
+    "notes": "v2.0.21 工作台重构：待筛选队列独立置于右侧上方，左右双栏均衡排版"
   },
   "multiproduct": {
-    "version": "2.2.23",
+    "version": "2.2.24",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.23 修复多文件夹原生拖入、待筛选队列排版与工作台布局优化"
+    "notes": "v2.2.24 工作台重构：待筛选队列独立置于右侧上方，左右双栏均衡排版"
   }
 }
