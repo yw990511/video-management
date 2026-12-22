@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.14",
+    "version": "2.0.15",
     "zip": "update_stable.zip",
-    "notes": "v2.0.14 彻底修复总素材库与合并/撤销导入时漏显未索引素材"
+    "notes": "v2.0.15 修复交接导入带外层目录时颜色误显示为产品名的问题"
   },
   "multiproduct": {
-    "version": "2.2.17",
+    "version": "2.2.18",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.17 彻底修复总素材库与合并/撤销导入时漏显未索引素材"
+    "notes": "v2.2.18 修复交接导入带外层目录时颜色误显示为产品名的问题"
   }
 }
