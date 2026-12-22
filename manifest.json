@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.22",
+    "version": "2.0.23",
     "zip": "update_stable.zip",
-    "notes": "v2.0.22 多文件夹队列移至素材文件夹正下方并放大素材与输出区域"
+    "notes": "v2.0.23 多文件夹拖入时自动隐藏单路径栏并统一 Apple 视觉样式"
   },
   "multiproduct": {
-    "version": "2.2.25",
+    "version": "2.2.26",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.25 多文件夹队列移至素材文件夹正下方并放大素材与输出区域"
+    "notes": "v2.2.26 多文件夹拖入时自动隐藏单路径栏并统一 Apple 视觉样式"
   }
 }
