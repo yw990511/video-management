@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.16",
+    "version": "2.0.19",
     "zip": "update_stable.zip",
-    "notes": "v2.0.16 新增全局持久化运行日志 app.log 与一键打开日志按钮"
+    "notes": "v2.0.19 多文件夹批量队列独立预设颜色 + 标签按素材库/当前视图动态隔离"
   },
   "multiproduct": {
-    "version": "2.2.19",
+    "version": "2.2.22",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.19 新增全局持久化运行日志 app.log 与一键打开日志按钮"
+    "notes": "v2.2.22 多文件夹批量队列独立预设颜色 + 标签按素材库/当前视图动态隔离"
   }
 }
