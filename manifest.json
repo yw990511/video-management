@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.19",
+    "version": "2.0.20",
     "zip": "update_stable.zip",
-    "notes": "v2.0.19 多文件夹批量队列独立预设颜色 + 标签按素材库/当前视图动态隔离"
+    "notes": "v2.0.20 修复多文件夹原生拖入、待筛选队列排版与工作台布局优化"
   },
   "multiproduct": {
-    "version": "2.2.22",
+    "version": "2.2.23",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.22 多文件夹批量队列独立预设颜色 + 标签按素材库/当前视图动态隔离"
+    "notes": "v2.2.23 修复多文件夹原生拖入、待筛选队列排版与工作台布局优化"
   }
 }
