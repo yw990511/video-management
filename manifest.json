@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.23",
+    "version": "2.0.24",
     "zip": "update_stable.zip",
-    "notes": "v2.0.23 多文件夹拖入时自动隐藏单路径栏并统一 Apple 视觉样式"
+    "notes": "v2.0.24 工作台渐进披露输出目录、一键用目录名填颜色与单文件夹紧凑布局"
   },
   "multiproduct": {
-    "version": "2.2.26",
+    "version": "2.2.27",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.26 多文件夹拖入时自动隐藏单路径栏并统一 Apple 视觉样式"
+    "notes": "v2.2.27 工作台渐进披露输出目录、一键用目录名填颜色与单文件夹紧凑布局"
   }
 }
