@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.31",
+    "version": "2.0.32",
     "zip": "update_stable.zip",
-    "notes": "修复导入标签在详情下拉/批量编辑不可见、跨范围 ⌘Z 误撤销及工作台误拖 JSON 弹窗 3 个问题"
+    "notes": "本地免费模型新增 Qwen3.5 9B / 4B（原生多模态），下载完成后自动检测 macOS 版本、内存与本机图文推理是否可用"
   },
   "multiproduct": {
-    "version": "2.2.34",
+    "version": "2.2.35",
     "zip": "update_multiproduct.zip",
-    "notes": "修复导入标签在详情下拉/批量编辑不可见、跨范围 ⌘Z 误撤销及工作台误拖 JSON 弹窗 3 个问题"
+    "notes": "本地免费模型新增 Qwen3.5 9B / 4B（原生多模态），下载完成后自动检测 macOS 版本、内存与本机图文推理是否可用"
   }
 }
