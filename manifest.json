@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.35",
+    "version": "2.0.36",
     "zip": "update_stable.zip",
-    "notes": "修复勾选「跳过 AI 直接导入」时未配置 API Key/本地模型仍被拦截的问题"
+    "notes": "修复「已填预设颜色，跳过 AI 直接导入」复选框被全局 CSS 覆盖导致显示灰框点不上的问题，勾选后主按钮自动切换为「直接导入素材库」"
   },
   "multiproduct": {
-    "version": "2.2.39",
+    "version": "2.2.40",
     "zip": "update_multiproduct.zip",
-    "notes": "修复勾选「跳过 AI 直接导入」时未配置 API Key/本地模型仍被拦截的问题"
+    "notes": "修复「已填预设颜色，跳过 AI 直接导入」复选框被全局 CSS 覆盖导致显示灰框点不上的问题，勾选后主按钮自动切换为「直接导入素材库」"
   }
 }
