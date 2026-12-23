@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.26",
+    "version": "2.0.27",
     "zip": "update_stable.zip",
-    "notes": "v2.0.26 新增从交接文档(.json)批量拖入提取并导入自定义标签功能"
+    "notes": "修复导入交接 JSON 标签时弹窗卡死/页面跳转问题（改用系统原生多选文件窗口 + 单次批量保存）"
   },
   "multiproduct": {
-    "version": "2.2.29",
+    "version": "2.2.30",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.29 新增从交接文档(.json)批量拖入提取并导入自定义标签功能"
+    "notes": "修复导入交接 JSON 标签时弹窗卡死/页面跳转问题（改用系统原生多选文件窗口 + 单次批量保存）"
   }
 }
