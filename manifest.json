@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.25",
+    "version": "2.0.26",
     "zip": "update_stable.zip",
-    "notes": "v2.0.25 增量包纳入 macOS 11+ 兼容的原生多文件夹拖入组件"
+    "notes": "v2.0.26 新增从交接文档(.json)批量拖入提取并导入自定义标签功能"
   },
   "multiproduct": {
-    "version": "2.2.28",
+    "version": "2.2.29",
     "zip": "update_multiproduct.zip",
-    "notes": "v2.2.28 增量包纳入 macOS 11+ 兼容的原生多文件夹拖入组件"
+    "notes": "v2.2.29 新增从交接文档(.json)批量拖入提取并导入自定义标签功能"
   }
 }
