@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.32",
+    "version": "2.0.33",
     "zip": "update_stable.zip",
-    "notes": "本地免费模型新增 Qwen3.5 9B / 4B（原生多模态），下载完成后自动检测 macOS 版本、内存与本机图文推理是否可用"
+    "notes": "修复 Qwen3.5 9B/4B 未显示在前端下拉列表及 llama-server 日志管道满导致推理卡死的 2 个关键 Bug"
   },
   "multiproduct": {
-    "version": "2.2.35",
+    "version": "2.2.36",
     "zip": "update_multiproduct.zip",
-    "notes": "本地免费模型新增 Qwen3.5 9B / 4B（原生多模态），下载完成后自动检测 macOS 版本、内存与本机图文推理是否可用"
+    "notes": "修复 Qwen3.5 9B/4B 未显示在前端下拉列表及 llama-server 日志管道满导致推理卡死的 2 个关键 Bug"
   }
 }
