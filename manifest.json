@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.34",
+    "version": "2.0.35",
     "zip": "update_stable.zip",
-    "notes": "工作台新增「已填预设颜色，跳过 AI 识别直接导入素材库打标」选项：免模型、秒级入库并支持后续全部打标与自定义标签增删改查"
+    "notes": "修复勾选「跳过 AI 直接导入」时未配置 API Key/本地模型仍被拦截的问题"
   },
   "multiproduct": {
-    "version": "2.2.38",
+    "version": "2.2.39",
     "zip": "update_multiproduct.zip",
-    "notes": "工作台新增「已填预设颜色，跳过 AI 识别直接导入素材库打标」选项：免模型、秒级入库并支持后续全部打标与自定义标签增删改查"
+    "notes": "修复勾选「跳过 AI 直接导入」时未配置 API Key/本地模型仍被拦截的问题"
   }
 }
