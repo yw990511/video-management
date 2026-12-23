@@ -5,8 +5,8 @@
     "notes": "修复 Qwen3.5 9B/4B 未显示在前端下拉列表及 llama-server 日志管道满导致推理卡死的 2 个关键 Bug"
   },
   "multiproduct": {
-    "version": "2.2.36",
+    "version": "2.2.37",
     "zip": "update_multiproduct.zip",
-    "notes": "修复 Qwen3.5 9B/4B 未显示在前端下拉列表及 llama-server 日志管道满导致推理卡死的 2 个关键 Bug"
+    "notes": "本地模型参考图色卡支持按产品独立添加、展示与学习（推理时自动仅加载当前所选产品的色卡）"
   }
 }
