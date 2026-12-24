@@ -1,12 +1,12 @@
 {
   "stable": {
-    "version": "2.0.37",
+    "version": "2.0.38",
     "zip": "update_stable.zip",
-    "notes": "彻底修复勾选「跳过 AI 直接导入」时后续队列素材仍调用 AI 识别的漏改点"
+    "notes": "修复工作台小窗口无法上下滑动导致 UI 被遮挡问题；彻底修复 Qwen3.5 本地模型推理失败（关闭思考模式 + 兼容 <think> 解析 + 开跑前自动拉起本地引擎）"
   },
   "multiproduct": {
-    "version": "2.2.41",
+    "version": "2.2.42",
     "zip": "update_multiproduct.zip",
-    "notes": "彻底修复勾选「跳过 AI 直接导入」时后续队列素材仍调用 AI 识别的漏改点"
+    "notes": "修复工作台小窗口无法上下滑动导致 UI 被遮挡问题；彻底修复 Qwen3.5 本地模型推理失败（关闭思考模式 + 兼容 <think> 解析 + 开跑前自动拉起本地引擎）"
   }
 }
